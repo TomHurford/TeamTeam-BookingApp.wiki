@@ -5,7 +5,7 @@ At KCL and other universities, societies typically host events that require the 
 
 # Implementation
 
-## Technology Stack:
+## Technology Stack
 - React.js
 - Node.js
 - PostgreSQL
