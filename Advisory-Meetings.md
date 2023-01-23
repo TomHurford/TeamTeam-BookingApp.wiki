@@ -1,4 +1,4 @@
-# Advisory Meetings
+
 
 - **First** advisory meeting with an academic 
   - Teams meeting and KEATS assignment    
