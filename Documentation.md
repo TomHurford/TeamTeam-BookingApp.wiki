@@ -18,5 +18,8 @@ At KCL and other universities, societies typically host events that require the 
 - Jest JavaScript Testing
 - ES6/7 Linting (To be decided)
 
-
-
+## Recommended Tools
+- PgAdmin
+- GitKraken
+- VScode
+- Postman/Thunderclient
