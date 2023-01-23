@@ -16,6 +16,7 @@ At KCL and other universities, societies typically host events that require the 
 - Parcel Bundler
 - Babel Compiler
 - Jest JavaScript Testing
+- ES6/7 Linting (To be decided)
 
 
 
