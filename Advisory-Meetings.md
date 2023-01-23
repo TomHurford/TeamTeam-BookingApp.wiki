@@ -1,7 +1,7 @@
 - **First** advisory meeting with an academic 
   - Teams meeting and KEATS assignment    
-  - Scheduled during a 25 minutes timeslot on one of the following days: Tuesday 25/1 (12:00-16:00), Friday 28/1 (13:00-17:00), Tuesday 1/2 (12:00- 
-    16:00), or Friday 4/2 (13:00-17:00).
+  - Scheduled during a 25 minutes timeslot on one of the following days: _Tuesday 25/1 (12:00-16:00), Friday 28/1 (13:00-17:00), Tuesday 1/2 (12:00- _
+    _16:00), or Friday 4/2 (13:00-17:00)_.
 
 - **Second** advisory meeting with an academic    
   - Teams meeting and KEATS assignment    
