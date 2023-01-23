@@ -11,4 +11,11 @@ At KCL and other universities, societies typically host events that require the 
 - PostgreSQL
 - Prisma
 
+### Side Notes for Tech Stack
+- Node Package Manager (NPM)
+- Parcel Bundler
+- Babel Compiler
+- Jest JavaScript Testing
+
+
 
