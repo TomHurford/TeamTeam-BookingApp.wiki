@@ -1,1 +1,6 @@
 Welcome to the TeamTeam-BookingApp wiki!
+
+This is part of the 5CCS2SEG Module at King's College London
+
+# Team Info
+- Tom Hurford k21002432
