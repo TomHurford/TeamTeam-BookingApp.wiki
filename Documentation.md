@@ -11,13 +11,18 @@ At KCL and other universities, societies typically host events that require the 
 - PostgreSQL
 - Prisma/Express.js
 
+### Versions
+- Node 18.13.0
+- npm 9.3.1
+- postgreSQL v15
+
 ### Side Notes for Tech Stack
 - Node Package Manager (NPM)
 - Parcel Bundler
 - Babel Compiler
 - Jest JavaScript Testing
 - Swagger API Documentation
-- ES6/7 Linting (To be decided)
+- ES6 Linting (To be decided)
 
 ## Recommended Tools
 - PgAdmin
