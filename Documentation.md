@@ -16,6 +16,7 @@ At KCL and other universities, societies typically host events that require the 
 - Parcel Bundler
 - Babel Compiler
 - Jest JavaScript Testing
+- Swagger API Documentation
 - ES6/7 Linting (To be decided)
 
 ## Recommended Tools
