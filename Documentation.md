@@ -10,7 +10,6 @@ At KCL and other universities, societies typically host events that require the 
 - Node.js
 - PostgreSQL
 - Express.js
-- Prisma
 
 ### Side Notes for Tech Stack
 - Node Package Manager (NPM)
