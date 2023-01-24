@@ -15,6 +15,7 @@ At KCL and other universities, societies typically host events that require the 
 - Node 18.13.0
 - npm 9.3.1
 - postgreSQL v15
+- pgAdmin 4 v6.19
 
 ### Side Notes for Tech Stack
 - Node Package Manager (NPM)
