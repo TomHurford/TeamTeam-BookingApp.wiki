@@ -31,3 +31,6 @@
 25. How is hosting managed where and who is responsible? Will you pay for the SSL
 26. How do you want the site to look? What are the themes and colors etc
 27. Will we need to implement discount codes for societies to release?
+
+##Client Meeting 1
+ - https://emckclac-my.sharepoint.com/:v:/g/personal/k21012668_kcl_ac_uk/EddCr7EdtoVJrr7Gw2JyS34B4SMYwayVuE9WMJNfHaxi3A
