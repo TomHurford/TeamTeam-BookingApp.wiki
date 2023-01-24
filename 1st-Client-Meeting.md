@@ -17,5 +17,7 @@
 12)	Key stakeholders: Talk to a society to gain info on what societies would like to be included.
 
 1st Meeting) Break project up into epics and user stories(e.g., Registration, Book events) and discuss techniques
+
 2nd Meeting) Feedback on what we have done so far.
+
 3rd Meeting) Final checks on the project
