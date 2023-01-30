@@ -32,3 +32,10 @@ At KCL and other universities, societies typically host events that require the 
 - Postman/Thunderclient
 - nodemon
 - React Developer Tools: [Chrome](https://chrome.google.com/webstore/detail/react-developer-tools/fmkadmapgofadopljbjfkapdkoienihi?hl=en) [Firefox](https://addons.mozilla.org/en-US/firefox/addon/react-devtools/)
+
+## Pages
+- Home page
+- Profile page
+- Sign up page
+- Login page
+- Events page
