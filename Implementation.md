@@ -8,5 +8,5 @@
 
 2) Login: Authorising student accounts should be done by the super-admin. Resetting passwords should also be possible here.
 3) Users need to be able to view all society events. //Work to be done!
-4)
+
 
