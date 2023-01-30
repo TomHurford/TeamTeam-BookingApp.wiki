@@ -9,7 +9,7 @@ At KCL and other universities, societies typically host events that require the 
 - React.js
 - Node.js
 - PostgreSQL
-- Prisma/Express.js
+- Express.js
 
 ### Versions
 - Node 18.13.0
