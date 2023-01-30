@@ -28,7 +28,7 @@ Users need to be able to request refunds via a form, where they then can be proc
 * User needs to be able to request refunds via form
 * User needs to be able to contact staff about event
 * User needs to be able to follow society and receive notification about events and updates from them
-#### Staff Module
+### Staff Module
 * Staff needs to be able to invite users to join the organisation
 * Staff needs to be able to view refund information and process refunds
 * Staff needs to be able to view contact data and reply to users
