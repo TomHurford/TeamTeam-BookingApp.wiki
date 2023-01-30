@@ -28,11 +28,11 @@ Users need to be able to request refunds via a form, where they then can be proc
 * User needs to be able to request refunds via form
 * User needs to be able to contact staff about event
 * User needs to be able to follow society and receive notification about events and updates from them
-###Staff Module
+#### Staff Module
 * Staff needs to be able to invite users to join the organisation
 * Staff needs to be able to view refund information and process refunds
 * Staff needs to be able to view contact data and reply to users
-###App functionality
+### App functionality
 * App needs to verify users by email.
 * App needs to promot events on the main page by user follow data and popular upcoming events
 * App needs to user emails to notify users
@@ -43,14 +43,14 @@ Users need to be able to request refunds via a form, where they then can be proc
 
 Users should be able to leave reveiws on events which can be reflected on event pages in a section about the organisation behind said event. Org Staff need to be able to view analytic data. They also need to be able to scan and "use" tickets for entry to events. The system payment system needs to be finalised and processed under preferably paypal, of which the orgs can setup a paypal account to the organisation which receives the funds from the checkout basket. Users should also be able to defer to cash payments on entry which should be reflected in the scan module upon entry(maybe). The app requires anti spam to prevent bots spamming information in contact forms or comment sections. App also needs to generate tickets in a way such that can be scanned by staff.
 
-###User Module
+### User Module
 * User needs to be able to leave reviews on events which are reflected on event pages and in a section about the organisation.
 * User needs to be able to defer payment to cash (upon staff choice) and it be reflected by scanning module.
-###Staff Module
+### Staff Module
 * Staff needs to be able to view and monitor analytic data.
 * Staff needs to be able to monitor and control reviews left.
 * Staff needs to be able to scan and thus "use" tickets via app
-###App Functionality
+### App Functionality
 * App needs to be able to process payments via paypal
 * App needs to be able to process refunds on tickets
 * App needs to generate ticket data (qr/ bar code) for scanning module
