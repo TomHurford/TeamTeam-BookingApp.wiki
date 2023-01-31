@@ -33,6 +33,9 @@ At KCL and other universities, societies typically host events that require the 
 - nodemon
 - React Developer Tools: [Chrome](https://chrome.google.com/webstore/detail/react-developer-tools/fmkadmapgofadopljbjfkapdkoienihi?hl=en) [Firefox](https://addons.mozilla.org/en-US/firefox/addon/react-devtools/)
 
+LINK TO BRANCH STRUCTURING
+[Team Team.pdf](https://github.com/TomHurford/TeamTeam-BookingApp/files/10546703/Team.Team.pdf)
+
 ## Pages
 - Home page
 - Profile page
