@@ -57,5 +57,8 @@ Users should be able to leave reveiws on events which can be reflected on event 
 * App needs to be have anti spam built in to all modules
 
 ## Epic 4
-The site needs to host fees towards the societys at a reasonable margin without causing several charges on users paypal account either in the form of charging the org or the user and then transferring the funds to the org.
+The site needs to host fees towards the societies at a reasonable margin without causing several charges on users paypal account either in the form of charging the org or the user and then transferring the funds to the org. Add a time buffer so user can keep and reserve their tickets for a certain period of time for an event.
 
+### User Module 
+
+* Users can reserve the tickets for a certain amount of time.
