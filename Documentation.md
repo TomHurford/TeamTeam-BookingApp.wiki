@@ -39,9 +39,9 @@ LINK TO BRANCH STRUCTURING
 ## Pages
 - Home page
   * Welcome message for the user
-  * Search bar for finding an event
-  * Viewing the list of events with name, description, date and location specified
-  * Access to sign-up, login, societies, contact and basket pages
+  * Users can use the search bar for finding an event
+  * Users can view the list of events with name, description, date and location specified
+  * Users have access to sign-up, login, societies, contact and basket pages
 - Sign up page
   * Users are be able to sign up
 - Login page
