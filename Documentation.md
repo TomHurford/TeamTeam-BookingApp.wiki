@@ -38,7 +38,26 @@ LINK TO BRANCH STRUCTURING
 
 ## Pages
 - Home page
-- Profile page
+  * Welcome message for the user
+  * Search bar for finding an event
+  * Viewing the list of events with name, description, date and location specified
+  * Access to sign-up, login, societies, contact and basket pages
 - Sign up page
+  * Users are be able to sign up
 - Login page
-- Events page
+  * Users are be able to log in
+- Societies page
+  * Users can view the societies on offer 
+  * The societies are organised into different categories (eg. sport, social...etc) 
+- Contact page
+  * Users are able to contact administrators for help
+- Basket page
+  * Users are able to view their basket of orders
+  * Users can see their total payment amount 
+- Event Description page 
+  * Users can click on an event on the home page to view an event's description
+  * Users are able to buy multiple tickets of different types(eg. free tickets, £10 tickets...etc) for the same event 
+- Purchase page
+  * Users can view their past and upcoming orders
+- PayPal page
+  * Location for the PayPal payment system 
