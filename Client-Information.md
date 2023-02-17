@@ -1,6 +1,6 @@
 # 3 Meetings Recommended
 1. Start of project outline requirements, objectives and expectations
-2. Mid Project 1st Devliverable
+2. Mid Project 1st Deliverable
 3. Towards end final changes and tweaks
 
 ## Client Questions
@@ -10,7 +10,7 @@
 4. Who is providing customer support?
 5. Do we need to handle refunds and cancellations?
 6. Is this limited to university students, how should societies control who is booking the event
-7. How would you envision openning the page and buying a ticket to an event, what information do you want to see
+7. How would you envision opening the page and buying a ticket to an event, what information do you want to see
 8. Will there be other universities using the application
 9. Will societies want to be able to see analytics
 10. How will societies check tickets at the door?
