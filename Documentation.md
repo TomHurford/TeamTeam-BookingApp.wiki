@@ -25,7 +25,8 @@ At KCL and other universities, societies typically host events that require the 
 - Swagger API Documentation
 - ES6 Linting (To be decided)
 
-## Recommended Tools
+## Recommended Tools/Platforms
+- Docker
 - PgAdmin
 - GitKraken
 - VScode
