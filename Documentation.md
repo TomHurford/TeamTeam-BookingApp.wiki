@@ -37,27 +37,27 @@ LINK TO BRANCH STRUCTURING
 [Team Team.pdf](https://github.com/TomHurford/TeamTeam-BookingApp/files/10546703/Team.Team.pdf)
 
 ## Pages
-1.**Home page**
+1. **Home page**
   - Welcome message for the user
   - Users can use the search bar for finding an event
   - Users can view the list of events with name, description, date and location specified
   - Users have access to sign-up, login, societies, contact and basket pages
-2.**Sign up page**
+2. **Sign up page**
   - Users are be able to sign up
-3.**Login page**
+3. **Login page**
   - Users are be able to log in
-4.**Societies page**
+4. **Societies page**
   - Users can view the societies on offer 
   - The societies are organised into different categories (eg. sport, social...etc) 
-5.**Contact page**
+5. **Contact page**
   - Users are able to contact administrators for help
-6.**Basket page**
+6. **Basket page**
   - Users are able to view their basket of orders
   - Users can see their total payment amount 
-7.**Event Description page** 
+7. **Event Description page** 
   - Users can click on an event on the home page to view an event's description
   - Users are able to buy multiple tickets of different types(eg. free tickets, £10 tickets...etc) for the same event 
-8.**Purchase page**
+8. **Purchase page**
   - Users can view their past and upcoming orders
-9.**PayPal page**
+9. **PayPal page**
   - Location for the PayPal payment system 
