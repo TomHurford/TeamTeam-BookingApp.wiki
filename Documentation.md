@@ -69,3 +69,6 @@ LINK TO DATABASE DESIGN USED IN APPLICATION
   - Users can view their past and upcoming orders
 9. **PayPal page**
   - Location for the PayPal payment system 
+
+## Testing
+- We are employing Test-Driven Development when developing and testing our code
