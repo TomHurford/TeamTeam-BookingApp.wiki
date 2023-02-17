@@ -61,7 +61,7 @@ LINK TO DATABASE DESIGN USED IN APPLICATION
   - Users can see their total payment amount 
 7. **Event Description page** 
   - Users can click on an event on the home page to view an event's description
-  - Users are able to buy multiple tickets of different types(eg. free tickets, £10 tickets...etc) for the same event 
+  - Here, users are able to buy multiple tickets of different types(eg. free tickets, £10 tickets...etc) for that event 
 8. **Purchase page**
   - Users can view their past and upcoming orders
 9. **PayPal page**
