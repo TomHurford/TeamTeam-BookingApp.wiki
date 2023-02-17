@@ -44,7 +44,7 @@ LINK TO BRANCH STRUCTURING
 LINK TO DATABASE DESIGN USED IN APPLICATION
 (https://lucid.app/lucidchart/e6e5a32e-14a9-4ca9-a7af-4a53bfaa3f77/edit?viewport_loc=3329%2C-498%2C1891%2C963%2C0_0&invitationId=inv_feff4558-cfff-42ae-ae76-b1bfb0a6eef1)
 
-## Pages
+## Pages on Application
 1. **Home page**
   - Welcome message for the user
   - Users can use the search bar for finding an event
