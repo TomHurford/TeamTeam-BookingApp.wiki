@@ -5,6 +5,9 @@ At KCL and other universities, societies typically host events that require the 
 
 # Implementation
 
+## Software Development Model 
+- We are adopting an Iterative model approach to developing this application.
+
 ## Technology Stack
 - React.js
 - Node.js
