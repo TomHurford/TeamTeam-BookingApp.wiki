@@ -71,4 +71,4 @@ LINK TO DATABASE DESIGN USED IN APPLICATION
   - Location for the PayPal payment system 
 
 ## Testing
-- We are employing Test-Driven Development when developing and testing our code
+- We are employing Test-Driven Development when developing and testing our code.
