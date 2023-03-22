@@ -6,7 +6,7 @@ At KCL and other universities, societies typically host events that require the 
 # Implementation
 
 ## Software Development Model 
-- We are adopting an Iterative model approach to developing this application.
+- We are adopting a combination between an Incremental and Iterative model approach to developing this application.
 
 ## Technology Stack
 - React.js
@@ -18,20 +18,16 @@ At KCL and other universities, societies typically host events that require the 
 - Node 18.13.0
 - npm 9.3.1
 - postgreSQL v15
-- pgAdmin 4 v6.19
+- Prisma
 
 ### Side Notes for Tech Stack
 - Node Package Manager (NPM)
-- Parcel Bundler
-- Babel Compiler
 - Jest JavaScript Testing
 - Swagger API Documentation
 - ES6 Linting (To be decided)
 
 ## Recommended Tools/Platforms
 - Docker
-- PgAdmin
-- GitKraken
 - VScode
 - Postman/Thunderclient
 - nodemon
@@ -49,26 +45,38 @@ LINK TO SOFTWARE AND DATABASE DESIGN USED IN APPLICATION
   - Welcome message for the user
   - Users can use the search bar for finding an event
   - Users can view the list of events with name, description, date and location specified
-  - Users have access to sign-up, login, societies, contact and basket pages
-2. **Sign up page**
-  - Users are be able to sign up
-3. **Login page**
-  - Users are be able to log in
-4. **Societies page**
-  - Users can view the societies on offer 
+
+2. **Login/Sign up**
+  - Users are able to sign up
+  - Users are able to log in
+  - Users can log out
+  - Users can reset password if they choose to or have forgotten
+
+
+3. **Societies page**
+  - Users can view the societies by scrolling across pages  
+  - Users can use the search bar for finding societies
   - The societies are organised into different categories (eg. sport, social...etc) 
-5. **Contact page**
-  - Users are able to contact administrators for help
-6. **Basket page**
-  - Users are able to view their basket of orders
-  - Users can see their total payment amount 
-7. **Event Description page** 
-  - Users can click on an event on the home page to view an event's description
+  - Can see the events listed under each society
+  - Contact form for each society
+
+4. **Contact page**
+  - Users are able to report queries in a contact form
+
+5. **Basket page**
+  - Users are able to view their basket of tickets
+  - Users can see the total price of the tickets they look to purchase  
+
+6. **Event Details page** 
+  - Users can click on an event on the home page or the view society page to view an event's description
   - Here, users are able to buy multiple tickets of different types(eg. free tickets, £10 tickets...etc) for that event 
-8. **Purchase page**
+
+7. **Purchase page**
   - Users can view their past and upcoming orders
-9. **PayPal page**
-  - Location for the PayPal payment system 
+  - Users will receive a ticket barcode 
+
+9. *About, Privacy and Terms and Conditions pages*
 
 ## Testing
-- We are employing Test-Driven Development when developing and testing our code.
+- Front-end: Cypress, React Testing Library, Jest 
+- Back-end: Jest
